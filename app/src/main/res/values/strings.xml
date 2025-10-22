@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">pmd_lab6</string>
+    <string name="here_ll_be_ur_name">Здесь будет ваше имя</string>
+    <string name="show_dialog">Показать диалог</string>
+    <string name="enter_ur_name">Введите ваше имя:</string>
+    <string name="ur_name">Ваше имя</string>
+    <string name="data_entry">Ввод данных</string>
+    <string name="send_name">Передать имя</string>
+    <string name="close">Закрыть</string>
+    <string name="exit">Выход</string>
+    <string name="u_aint_enter_ur_name">Вы не ввели ваше имя!</string>
+    <string name="hello_w_comma">"Привет, "</string>
+</resources>
